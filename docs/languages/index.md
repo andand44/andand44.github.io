@@ -9,6 +9,7 @@
 - [CSS3](css3.md)
 - [HTML](html.md)
 - [HTML5](html5.md)
+- [JavaScript](javascript.md)
 - [Python](python.md)
 - [SCSS](scss.md)
 - [SQL](sql.md)

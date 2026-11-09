@@ -11,6 +11,7 @@
 - [LangChain-Qdrant](langchain-qdrant.md)
 - [LangChain](langchain.md)
 - [LangGraph](langgraph.md)
+- [Playwright](playwright.md)
 - [Pydantic](pydantic.md)
 - [PydanticAI](pydanticai.md)
 - [Pytest](pytest.md)

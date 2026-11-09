@@ -39,6 +39,7 @@ HTML решает несколько ключевых задач:
 В этом примере `<!DOCTYPE html>` объявляет тип документа, тег `<html>` является корневым, `<head>` содержит метаданные, а `<body>` — видимое содержимое страницы.
 
 ## Проекты
+- [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [albina](https://github.com/andand44/albina)
 - [genotek](https://github.com/andand44/genotek)
 - [site](https://github.com/andand44/site)

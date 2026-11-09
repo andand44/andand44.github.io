@@ -132,5 +132,25 @@
     "Vanilla JS",
     "Docker",
     "Docker Compose"
+  ],
+  "ai_multi_agent": [
+    "LangGraph",
+    "LLM",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "JSON",
+    "Pydantic",
+    "Node.js",
+    "Playwright",
+    "Python",
+    "FastAPI",
+    "DeepSeek",
+    "APInex",
+    "Ollama",
+    "Gemini 3.8 Flash",
+    "Docker",
+    "Docker Compose",
+    "pip"
   ]
 }

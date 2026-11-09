@@ -58,6 +58,7 @@ docker run -p 5000:5000 my-flask-app
 После выполнения этих команд приложение будет доступно по адресу `http://localhost:5000`.
 
 ## Проекты
+- [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [ai_self_rag](https://github.com/andand44/ai_self_rag)
 - [ai_guardrails_system](https://github.com/andand44/ai_guardrails_system)
 - [enterprise-rag-service](https://github.com/andand44/enterprise-rag-service)

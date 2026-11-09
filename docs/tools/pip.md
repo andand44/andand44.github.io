@@ -43,6 +43,7 @@ pip install -r requirements.txt
 ```
 
 ## Проекты
+- [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [ai_data_analyst](https://github.com/andand44/ai_data_analyst)
 - [enterprise-rag-service](https://github.com/andand44/enterprise-rag-service)
 - [modulbank-test](https://github.com/andand44/modulbank-test)

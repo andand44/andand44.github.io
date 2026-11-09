@@ -48,6 +48,7 @@ async def update_item(item_id: int, item: Item):
 Чтобы запустить это приложение, достаточно сохранить код в файл `main.py` и выполнить команду `uvicorn main:app --reload` в терминале.
 
 ## Проекты
+- [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [ai_self_rag](https://github.com/andand44/ai_self_rag)
 - [ai_guardrails_system](https://github.com/andand44/ai_guardrails_system)
 - [enterprise-rag-service](https://github.com/andand44/enterprise-rag-service)

@@ -4,6 +4,7 @@
 
 ## Статьи в этой категории:
 
+- [APInex](apinex.md)
 - [BeautifulSoup4](beautifulsoup4.md)
 - [Cloudflare Worker](cloudflare-worker.md)
 - [ddgs](ddgs.md)
@@ -16,6 +17,7 @@
 - [Langfuse](langfuse.md)
 - [n8n](n8n.md)
 - [Natasha](natasha.md)
+- [Node.js](node-js.md)
 - [Ollama](ollama.md)
 - [OpenAI API](openai-api.md)
 - [OpenTelemetry](opentelemetry.md)

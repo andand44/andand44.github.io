@@ -28,6 +28,7 @@ print(f"Сумма чисел: {total}")
 ```
 
 ## Проекты
+- [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [ai_self_rag](https://github.com/andand44/ai_self_rag)
 - [ai_guardrails_system](https://github.com/andand44/ai_guardrails_system)
 - [ai_data_analyst](https://github.com/andand44/ai_data_analyst)

@@ -4,6 +4,8 @@
 
 ## Статьи в этой категории:
 
+- [DeepSeek](deepseek.md)
+- [Gemini 3.8 Flash](gemini-3-8-flash.md)
 - [GigaChat](gigachat.md)
 - [LLM](llm.md)
 - [MCP Protocol](mcp-protocol.md)
