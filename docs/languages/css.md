@@ -64,5 +64,6 @@ p {
 ```
 
 ## Проекты
+- [ai_catalog_demo](https://github.com/andand44/ai_catalog_demo)
 - [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [astonia](https://github.com/andand44/astonia)

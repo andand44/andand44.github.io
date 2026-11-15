@@ -64,4 +64,5 @@ test('проверка главной страницы', async ({ page }) => {
 Такой тест можно запустить командой `npx playwright test`, а отчёт и трассировку — посмотреть через `npx playwright show-report`.
 
 ## Проекты
+- [ai_catalog_demo](https://github.com/andand44/ai_catalog_demo)
 - [ai_multi_agent](https://github.com/andand44/ai_multi_agent)

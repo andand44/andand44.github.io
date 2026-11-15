@@ -7,6 +7,7 @@
 - [aiogram](aiogram.md)
 - [Bitrix](bitrix.md)
 - [FastAPI](fastapi.md)
+- [Flask](flask.md)
 - [HuggingFace](huggingface.md)
 - [LangChain-Qdrant](langchain-qdrant.md)
 - [LangChain](langchain.md)

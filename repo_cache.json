@@ -152,5 +152,16 @@
     "Docker",
     "Docker Compose",
     "pip"
+  ],
+  "ai_catalog_demo": [
+    "Python",
+    "Playwright",
+    "Flask",
+    "SQLite",
+    "HTML",
+    "CSS",
+    "Vanilla JS",
+    "Docker",
+    "Docker Compose"
   ]
 }

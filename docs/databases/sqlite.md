@@ -52,4 +52,5 @@ SELECT * FROM projects;
 ```
 
 ## Проекты
+- [ai_catalog_demo](https://github.com/andand44/ai_catalog_demo)
 - [ai_data_analyst](https://github.com/andand44/ai_data_analyst)
