@@ -43,6 +43,7 @@ pip install -r requirements.txt
 ```
 
 ## Проекты
+- [desk-objects-detector](https://github.com/andand44/desk-objects-detector)
 - [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [ai_data_analyst](https://github.com/andand44/ai_data_analyst)
 - [enterprise-rag-service](https://github.com/andand44/enterprise-rag-service)

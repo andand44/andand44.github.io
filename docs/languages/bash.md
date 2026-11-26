@@ -34,4 +34,5 @@ fi
 - Конструкция `if...then...else` проверяет результат поиска и выводит понятное сообщение для пользователя.
 
 ## Проекты
+- [desk-objects-detector](https://github.com/andand44/desk-objects-detector)
 - [ai_data_analyst](https://github.com/andand44/ai_data_analyst)

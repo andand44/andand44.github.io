@@ -28,6 +28,7 @@ print(f"Сумма чисел: {total}")
 ```
 
 ## Проекты
+- [desk-objects-detector](https://github.com/andand44/desk-objects-detector)
 - [ai_catalog_demo](https://github.com/andand44/ai_catalog_demo)
 - [ai_multi_agent](https://github.com/andand44/ai_multi_agent)
 - [ai_self_rag](https://github.com/andand44/ai_self_rag)

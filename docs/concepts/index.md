@@ -6,6 +6,7 @@
 
 - [BM25](bm25.md)
 - [Cross-Encoder](cross-encoder.md)
+- [CSV](csv.md)
 - [E5 embeddings](e5-embeddings.md)
 - [JSON](json.md)
 - [RAG](rag.md)

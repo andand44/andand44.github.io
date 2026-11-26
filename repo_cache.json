@@ -163,5 +163,14 @@
     "Vanilla JS",
     "Docker",
     "Docker Compose"
+  ],
+  "desk-objects-detector": [
+    "Python",
+    "YOLOv8",
+    "YOLOv8n",
+    "Roboflow",
+    "CSV",
+    "Bash",
+    "pip"
   ]
 }
